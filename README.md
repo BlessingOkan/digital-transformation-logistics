@@ -8,7 +8,7 @@ starting with IoT shipment tracking.
 
 ## Contents
 - Presentation slide deck (PowerPoint)
-- [Recorded video walkthrough](https://drive.google.com/file/d/18eAxpZDeGdaM8bybm26RC3OXX0ll0iZ8/view?usp=sharing)
+# - [Recorded video walkthrough](https://drive.google.com/file/d/18eAxpZDeGdaM8bybm26RC3OXX0ll0iZ8/view?usp=sharing)
 
 ## Course
 CST 305 – Cutting Edge Technology: Trends and Applications
